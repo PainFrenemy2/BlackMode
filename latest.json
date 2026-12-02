@@ -1,14 +1,14 @@
 {
-    "version":  "1.0.23",
+    "version":  "1.0.24",
     "channel":  "stable",
     "date":  "2026-12-02",
     "notes":  [
-                  "Постачальник KTC у конструкторі й базі збірок: наявність і дати надходження, РРЦ підтягується сам при збереженні. ТТН ROZETKA Delivery і Meest прямо із замовлення, наклейка PDF. Місце на Розетці й на Промі: на якому місці ваш товар серед схожих і яка ціна потрібна для топу. РРЦ для деталей, доданих вручну. Програма швидше працює з сервером."
+                  "Нове новорічне лого: у вікні завантаження, на екрані входу і в програмі. Місце на Розетці й на Промі в новому вигляді."
               ],
     "mandatory":  false,
     "package":  {
-                    "url":  "https://github.com/PainFrenemy2/BlackMode/releases/download/v1.0.23/BlackMode-1.0.23-win64.zip",
-                    "sha256":  "5dab98824b6cbf0a623bb728e5c9c892e1cc46502b16f933fe348271c45187b8",
-                    "size":  8162460
+                    "url":  "https://github.com/PainFrenemy2/BlackMode/releases/download/v1.0.24/BlackMode-1.0.24-win64.zip",
+                    "sha256":  "4d0647fbc019498ec224a3ead545a635da3e07592c502d1aacffb2c999bfd0e3",
+                    "size":  8681196
                 }
 }
