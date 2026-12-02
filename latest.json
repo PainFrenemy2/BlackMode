@@ -1,16 +1,15 @@
 {
-    "version":  "1.0.25",
+    "version":  "1.0.26",
     "channel":  "stable",
     "date":  "2026-12-02",
     "notes":  [
-                  "Сповіщення в Telegram-групі по темах, налаштування в Керуванні",
-                  "ТТН у групу зі штрихкодом і наклейкою",
-                  "Штрихкод ТТН у картці замовлення"
+                  "Виправлено сторінку Аналітики",
+                  "Пороги цін знову в Аналітиці"
               ],
     "mandatory":  false,
     "package":  {
-                    "url":  "https://github.com/PainFrenemy2/BlackMode/releases/download/v1.0.25/BlackMode-1.0.25-win64.zip",
-                    "sha256":  "2f63695ba501e1f00b53718ef57056b019b2f963e13a7bd64de967debb55377c",
-                    "size":  8685281
+                    "url":  "https://github.com/PainFrenemy2/BlackMode/releases/download/v1.0.26/BlackMode-1.0.26-win64.zip",
+                    "sha256":  "6470a8ede961e987f02a0a084b1d9add760ac2189ce3e0ba27f0f19a1b0cc681",
+                    "size":  8685585
                 }
 }
