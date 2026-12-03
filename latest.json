@@ -1,15 +1,15 @@
 {
-    "version":  "1.0.26",
+    "version":  "1.0.27",
     "channel":  "stable",
-    "date":  "2026-12-02",
+    "date":  "2026-12-03",
     "notes":  [
-                  "Виправлено сторінку Аналітики",
-                  "Пороги цін знову в Аналітиці"
+                  "Перехід на сторінку за номером у списках",
+                  "У виборі збірки для картки ПК видно, що збірка вже в іншій картці"
               ],
     "mandatory":  false,
     "package":  {
-                    "url":  "https://github.com/PainFrenemy2/BlackMode/releases/download/v1.0.26/BlackMode-1.0.26-win64.zip",
-                    "sha256":  "6470a8ede961e987f02a0a084b1d9add760ac2189ce3e0ba27f0f19a1b0cc681",
-                    "size":  8685585
+                    "url":  "https://github.com/PainFrenemy2/BlackMode/releases/download/v1.0.27/BlackMode-1.0.27-win64.zip",
+                    "sha256":  "6e349c85708c6283afddcdcc1e2bb123152a48b63d6b20dec842dec6c19d2446",
+                    "size":  8686978
                 }
 }
