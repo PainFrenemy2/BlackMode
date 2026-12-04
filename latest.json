@@ -1,15 +1,15 @@
 {
-    "version":  "1.0.28",
+    "version":  "1.0.29",
     "channel":  "stable",
     "date":  "2026-12-04",
     "notes":  [
-                  "Характеристики ПК на Промі тепер потрапляють у фільтри",
-                  "Довідники характеристик Прому в налаштуваннях Прому"
+                  "Пром: кнопка «Переглянути XML» у налаштуваннях Прому",
+                  "Картка товару: кнопка «На Промі» відкриває товар на сайті Прому"
               ],
     "mandatory":  false,
     "package":  {
-                    "url":  "https://github.com/PainFrenemy2/BlackMode/releases/download/v1.0.28/BlackMode-1.0.28-win64.zip",
-                    "sha256":  "a6570363818bde8b2fb815233512df98c8005b9b8fa17bf322d0533b5f260032",
-                    "size":  8690017
+                    "url":  "https://github.com/PainFrenemy2/BlackMode/releases/download/v1.0.29/BlackMode-1.0.29-win64.zip",
+                    "sha256":  "eb7e3cda06d3f5820a8df3d6c25114e80a10ad2c19c39c2c171cc45e8eebce63",
+                    "size":  8691329
                 }
 }
