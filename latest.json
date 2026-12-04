@@ -1,15 +1,15 @@
 {
-    "version":  "1.0.27",
+    "version":  "1.0.28",
     "channel":  "stable",
-    "date":  "2026-12-03",
+    "date":  "2026-12-04",
     "notes":  [
-                  "Перехід на сторінку за номером у списках",
-                  "У виборі збірки для картки ПК видно, що збірка вже в іншій картці"
+                  "Характеристики ПК на Промі тепер потрапляють у фільтри",
+                  "Довідники характеристик Прому в налаштуваннях Прому"
               ],
     "mandatory":  false,
     "package":  {
-                    "url":  "https://github.com/PainFrenemy2/BlackMode/releases/download/v1.0.27/BlackMode-1.0.27-win64.zip",
-                    "sha256":  "6e349c85708c6283afddcdcc1e2bb123152a48b63d6b20dec842dec6c19d2446",
-                    "size":  8686978
+                    "url":  "https://github.com/PainFrenemy2/BlackMode/releases/download/v1.0.28/BlackMode-1.0.28-win64.zip",
+                    "sha256":  "a6570363818bde8b2fb815233512df98c8005b9b8fa17bf322d0533b5f260032",
+                    "size":  8690017
                 }
 }
