@@ -1,14 +1,14 @@
 {
-    "version":  "1.0.34",
+    "version":  "1.0.35",
     "channel":  "stable",
-    "date":  "2026-12-10",
+    "date":  "2026-12-16",
     "notes":  [
-                  "Каталог товарів: значки під назвою ПК (закупка, постачальники, код) переносяться на другий рядок і не налазять на колонку закупівлі. DC Link: прайс тепер приходить через офіційне API постачальника."
+                  "Захист доступу: ключ ПК тепер видається лише тому комп\u0027ютеру, якому він належить, одного коду ПК для цього вже недостатньо."
               ],
     "mandatory":  false,
     "package":  {
-                    "url":  "https://github.com/PainFrenemy2/BlackMode/releases/download/v1.0.34/BlackMode-1.0.34-win64.zip",
-                    "sha256":  "a714799dbf561ddbd71974dd8c54357ab890fc318b5afb57a8287dc30e2173c5",
-                    "size":  8719338
+                    "url":  "https://github.com/PainFrenemy2/BlackMode/releases/download/v1.0.35/BlackMode-1.0.35-win64.zip",
+                    "sha256":  "a44a1ab16fb6f452a6a0983af47e7926dc4c52be79559d68194589a8036d352f",
+                    "size":  8720352
                 }
 }
